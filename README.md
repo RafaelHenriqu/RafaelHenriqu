@@ -2,7 +2,7 @@
 
 **`Desenvolvedor Back-end`**
 
-Me chamo Rafael Henrique, tenho 20 anos e estudo desenvolvimento back-end de forma autodidata, com foco na criação de APIs, aplicações utilitárias e projetos práticos.
+Me chamo Rafael Henrique, tenho 21 anos e estudo desenvolvimento back-end de forma autodidata, com foco na criação de APIs, aplicações utilitárias e projetos práticos.
 
 ---
 
