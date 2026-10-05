@@ -14,6 +14,10 @@ Extensão de navegador publicada, desenvolvida para reduzir distrações ao ocul
 **ContratEasy**
 API back-end para geração e gerenciamento de contratos personalizados, com autenticação de usuários, controle de acesso e integração com banco de dados.
 
+**TaskFlow API**
+API RESTful com autenticação JWT, controle de acesso por usuário  e gerenciamento hierárquico de workspaces, projetos e tarefas.
+
+
 **Minecraft Tick Converter**
 Aplicação web publicada para conversão de tempo em ticks do Minecraft, com interface própria, sistema de temas e versão desktop com Electron.
 
