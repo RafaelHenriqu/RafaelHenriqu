@@ -8,31 +8,24 @@ Me chamo Rafael Henrique, tenho 21 anos e estudo desenvolvimento back-end de for
 
 ### Projetos em destaque
 
-**CleanTube – Stay Focused**
-Extensão de navegador publicada, desenvolvida para reduzir distrações ao ocultar conteúdos curtos em plataformas como YouTube, Instagram e TikTok.
+**SimpleBG**
+Aplicação de blog com sistema de publicação e controle de acesso por cargos. Os usuários member podem visualizar publicações, enquanto owner tem permissão para criar. A autenticação é feita via JWT, as senhas são protegidas com Bcrypt e toda entrada de dados é validada com Zod.
 
 **ContratEasy**
-API back-end para geração e gerenciamento de contratos personalizados, com autenticação de usuários, controle de acesso e integração com banco de dados.
+O ContratEasy é uma API RESTful para gerenciamento de contratos. Permite criar, editar, visualizar e remover contratos, com autenticação via JWT e controle de visibilidade por status.
 
 **TaskFlow API**
-API RESTful com autenticação JWT, controle de acesso por usuário  e gerenciamento hierárquico de workspaces, projetos e tarefas.
+API RESTful para gerenciamento de projetos e tarefas, construída com Node.js, Express e MySQL.
 
 
-**Minecraft Tick Converter**
-Aplicação web publicada para conversão de tempo em ticks do Minecraft, com interface própria, sistema de temas e versão desktop com Electron.
+**CleanTube – Stay Focused**
+Extensão de navegador publicada, desenvolvida para reduzir distrações ao ocultar conteúdos curtos em plataformas como YouTube, Instagram e TikTok.
 
 ---
 
 ### Tecnologias
 
 <img 
- align="left" 
- alt="JavaScript" 
- title="JavaScript"
- width="30px" 
- style="padding-right: 10px;" 
- src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/javascript/javascript-original.svg" 
-/> <img 
  align="left" 
  alt="Node.js" 
  title="Node.js"
